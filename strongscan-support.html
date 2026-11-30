@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>StrongScan — Support</title>
+    <style>
+        :root {
+            --text: #1d1d1f;
+            --body: #333;
+            --muted: #86868b;
+            --rule: #e5e5e5;
+            --link: #0066cc;
+            --accent: #ff9500;
+            --background: #fff;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --text: #f5f5f7;
+                --body: #c7c7cc;
+                --muted: #8e8e93;
+                --rule: #2c2c2e;
+                --link: #2997ff;
+                --background: #0d0d14;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--background);
+            padding: 40px 20px;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        p, li {
+            margin-bottom: 16px;
+            color: var(--body);
+        }
+        ul {
+            padding-left: 22px;
+            margin-bottom: 16px;
+        }
+        li { margin-bottom: 8px; }
+        .updated {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 32px;
+        }
+        .summary {
+            border-left: 3px solid var(--accent);
+            padding: 4px 0 4px 16px;
+            margin-bottom: 8px;
+        }
+        .contact {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--rule);
+        }
+        a { color: var(--link); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .email-button {
+            font: inherit;
+            color: var(--link);
+            background: none;
+            border: 1px solid var(--rule);
+            border-radius: 8px;
+            padding: 6px 14px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>StrongScan Support</h1>
+    <p class="updated">Last updated: November 30, 2026</p>
+
+    <p class="summary">Questions, a bug, or a receipt it named wrong? Email us (see Contact below). StrongScan scans to a named PDF that you send or save. Everything happens on your iPhone.</p>
+
+    <h2>Scanning</h2>
+    <ul>
+        <li><strong>Receipt or Document:</strong> pick one on the Home screen before you scan. Receipt mode names the file <em>date Vendor $Total</em>; Document mode names it with the date.</li>
+        <li><strong>Long receipts:</strong> in Receipt mode, take two to four photos down the receipt with some overlap. StrongScan joins them into one page.</li>
+        <li><strong>Wrong name?</strong> Tap the name on the Done screen to change it before you share or save.</li>
+        <li><strong>Several scans:</strong> tap Scan Another to keep the current one in a batch, then Share All or Save All.</li>
+    </ul>
+
+    <h2>Saving and sharing</h2>
+    <ul>
+        <li><strong>One-tap save:</strong> Settings → One-tap save → Choose Folder. A "Save to" button for that folder then appears on the Done screen.</li>
+        <li><strong>CSV file:</strong> Settings → Also save a CSV file writes Date, Payee, Amount, Tax and Currency next to each PDF, for budgeting apps.</li>
+        <li><strong>File too big?</strong> Use the Size menu on the Done screen (Auto, Under 1 MB, Under 500 KB or Custom).</li>
+    </ul>
+
+    <h2>Editing</h2>
+    <ul>
+        <li><strong>Pages:</strong> reorder, rotate or delete pages, or add pages from a PDF in Files.</li>
+        <li><strong>Sign:</strong> draw your signature, then drag and pinch it into place. Turn on the save option to reuse it next time.</li>
+    </ul>
+
+    <h2>From other apps</h2>
+    <ul>
+        <li><strong>Share to StrongScan:</strong> in Photos, Mail, Files or Safari tap Share → StrongScan, then open StrongScan to finish.</li>
+        <li><strong>Widget and Control Center:</strong> add the Scan widget to your Home Screen or Lock Screen, or the Scan controls to Control Center, to start a scan in one tap.</li>
+        <li><strong>Siri and Shortcuts:</strong> say "Scan a receipt with StrongScan", or use the Scan Receipt, Make PDF from Images and Get Receipt Details actions in the Shortcuts app. You can also put the scan shortcut on the Action button.</li>
+    </ul>
+
+    <h2>Your data and privacy</h2>
+    <p>There's no account, no ads, no tracking and no internet connection. Scans stay on your iPhone until you save or share them, and the app keeps no history. Read the <a href="strongscan-privacy-policy.html">StrongScan Privacy Policy</a> for the details.</p>
+
+    <div class="contact">
+        <h2>Contact</h2>
+        <p><button class="email-button" type="button" onclick="showEmail(this)">Show email address</button><noscript>support (at) icedigital (dot) co</noscript></p>
+        <p>Please include your iPhone model and iOS version, and the app version from Settings → About.</p>
+        <p>StrongScan is made by Ice Digital.</p>
+    </div>
+    <script>
+        // The address is put together only when someone taps the button, so it
+        // never appears in the page for address-harvesting bots.
+        function showEmail(button) {
+            var parts = ["support", "icedigital", "co"];
+            var address = parts[0] + "\u0040" + parts[1] + "." + parts[2];
+            var link = document.createElement("a");
+            link.href = "mail" + "to:" + address + "?subject=" + encodeURIComponent("StrongScan");
+            link.textContent = address;
+            button.replaceWith(link);
+        }
+    </script>
+</body>
+</html>
