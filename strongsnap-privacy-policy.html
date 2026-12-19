@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>StrongSnap — Privacy Policy</title>
+    <style>
+        :root {
+            --text: #1d1d1f;
+            --body: #333;
+            --muted: #86868b;
+            --rule: #e5e5e5;
+            --link: #0066cc;
+            --accent: #ff9500;
+            --background: #fff;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --text: #f5f5f7;
+                --body: #c7c7cc;
+                --muted: #8e8e93;
+                --rule: #2c2c2e;
+                --link: #2997ff;
+                --background: #0d0d14;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--background);
+            padding: 40px 20px;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        p, li {
+            margin-bottom: 16px;
+            color: var(--body);
+        }
+        ul {
+            padding-left: 22px;
+            margin-bottom: 16px;
+        }
+        li { margin-bottom: 8px; }
+        .updated {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 32px;
+        }
+        .summary {
+            border-left: 3px solid var(--accent);
+            padding: 4px 0 4px 16px;
+            margin-bottom: 8px;
+        }
+        .contact {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--rule);
+        }
+        a { color: var(--link); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .email-button {
+            font: inherit;
+            color: var(--link);
+            background: none;
+            border: 1px solid var(--rule);
+            border-radius: 8px;
+            padding: 6px 14px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>StrongSnap Privacy Policy</h1>
+    <p class="updated">Last updated: December 19, 2026</p>
+
+    <p>StrongSnap is developed by Ice Digital. Your privacy is important to us.</p>
+
+    <p class="summary">In short: there are no accounts, ads, analytics or tracking, and the app never connects to the internet. Captures stay on your Mac, are kept only until you quit unless you save them, and go only where you send them.</p>
+
+    <h2>Data Collection</h2>
+    <p>StrongSnap does not collect, sell, or share your personal data. There is no account to create, and Ice Digital never receives your captures or anything about how you use the app.</p>
+
+    <h2>Screen Recording</h2>
+    <p>StrongSnap uses the macOS Screen Recording permission, with your permission, to capture the part of the screen you select. It uses Apple's ScreenCaptureKit on your Mac. It captures only when you start a capture (with its shortcut or the menu bar icon); it does not record video or audio and does not watch your screen in the background.</p>
+    <p>During a scrolling capture, StrongSnap captures frames of the area you selected while you scroll, joins them into one image on your Mac, and then discards the frames.</p>
+
+    <h2>Where Your Captures Are Kept</h2>
+    <ul>
+        <li>A capture and its markup are kept in memory while StrongSnap is running, so you can go back to it from the strip of this session's captures. They are gone when you quit StrongSnap or delete them.</li>
+        <li>StrongSnap has no history or library on disk. A capture is kept after that only where you put it: a file you save, the clipboard when you copy, or something you send from the share sheet (Mail, Messages, another app). From then on, that copy is handled by the place you sent it.</li>
+        <li>If you choose a save folder, the app remembers that folder (a bookmark to it) so it can save there for you. You can stop using it any time in Settings.</li>
+    </ul>
+
+    <h2>Settings Kept Between Launches</h2>
+    <p>The app remembers only: your two capture shortcuts, your save folder, the last folder you saved to, and whether you have seen the welcome window. Open at login is a macOS setting you can change in StrongSnap's Settings or in System Settings. These stay on your Mac.</p>
+
+    <h2>Analytics &amp; Tracking</h2>
+    <p>StrongSnap contains no analytics SDKs, no crash reporting services, no advertising frameworks and no tracking. It makes no network connections of its own.</p>
+
+    <h2>Deleting Your Data</h2>
+    <p>Quitting StrongSnap deletes every capture you didn't save. Deleting the app removes its settings. Files you saved or shared elsewhere are yours to delete there.</p>
+
+    <h2>Children</h2>
+    <p>StrongSnap is not directed at children under 13 and does not knowingly collect information from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.</p>
+
+    <div class="contact">
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy, contact us by email: <button class="email-button" type="button" onclick="showEmail(this)">Show email address</button><noscript>support (at) icedigital (dot) co</noscript>.</p>
+    </div>
+    <script>
+        // The address is put together only when someone taps the button, so it
+        // never appears in the page for address-harvesting bots.
+        function showEmail(button) {
+            var parts = ["support", "icedigital", "co"];
+            var address = parts[0] + "\u0040" + parts[1] + "." + parts[2];
+            var link = document.createElement("a");
+            link.href = "mail" + "to:" + address + "?subject=" + encodeURIComponent("StrongSnap");
+            link.textContent = address;
+            button.replaceWith(link);
+        }
+    </script>
+</body>
+</html>
